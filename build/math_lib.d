@@ -1,0 +1,12 @@
+.\build\math_lib.o: packages\dataprocess\math_lib.c
+.\build\math_lib.o: packages\dataprocess\math_lib.h
+.\build\math_lib.o: .\packages\dataprocess\Include\arm_math.h
+.\build\math_lib.o: .\packages\dataprocess\Include\core_cm4.h
+.\build\math_lib.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\build\math_lib.o: .\packages\dataprocess\Include\core_cmInstr.h
+.\build\math_lib.o: .\packages\dataprocess\Include\cmsis_armcc.h
+.\build\math_lib.o: .\packages\dataprocess\Include\core_cmFunc.h
+.\build\math_lib.o: .\packages\dataprocess\Include\core_cmSimd.h
+.\build\math_lib.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\build\math_lib.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\build\math_lib.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h

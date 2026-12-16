@@ -1,0 +1,13 @@
+.\build\ulog.o: rt-thread\components\utilities\ulog\ulog.c
+.\build\ulog.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\ulog.o: rt-thread\components\utilities\ulog\ulog.h
+.\build\ulog.o: rt-thread\include\rtthread.h
+.\build\ulog.o: .\rtconfig.h
+.\build\ulog.o: rt-thread\include\rtdebug.h
+.\build\ulog.o: rt-thread\include\rtdef.h
+.\build\ulog.o: rt-thread\include\rtservice.h
+.\build\ulog.o: rt-thread\include\rtm.h
+.\build\ulog.o: rt-thread\include\rtthread.h
+.\build\ulog.o: rt-thread\components\finsh\finsh.h
+.\build\ulog.o: rt-thread\components\utilities\ulog\ulog_def.h
+.\build\ulog.o: rt-thread\include\rthw.h

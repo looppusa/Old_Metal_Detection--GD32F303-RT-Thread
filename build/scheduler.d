@@ -1,0 +1,11 @@
+.\build\scheduler.o: rt-thread\src\scheduler.c
+.\build\scheduler.o: rt-thread\include\rtthread.h
+.\build\scheduler.o: .\rtconfig.h
+.\build\scheduler.o: rt-thread\include\rtdebug.h
+.\build\scheduler.o: rt-thread\include\rtdef.h
+.\build\scheduler.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\scheduler.o: rt-thread\include\rtservice.h
+.\build\scheduler.o: rt-thread\include\rtm.h
+.\build\scheduler.o: rt-thread\include\rtthread.h
+.\build\scheduler.o: rt-thread\components\finsh\finsh.h
+.\build\scheduler.o: rt-thread\include\rthw.h

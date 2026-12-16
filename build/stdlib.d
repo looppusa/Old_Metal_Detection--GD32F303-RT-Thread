@@ -1,0 +1,13 @@
+.\build\stdlib.o: rt-thread\components\libc\compilers\common\stdlib.c
+.\build\stdlib.o: rt-thread\include\rtthread.h
+.\build\stdlib.o: .\rtconfig.h
+.\build\stdlib.o: rt-thread\include\rtdebug.h
+.\build\stdlib.o: rt-thread\include\rtdef.h
+.\build\stdlib.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\stdlib.o: rt-thread\include\rtservice.h
+.\build\stdlib.o: rt-thread\include\rtm.h
+.\build\stdlib.o: rt-thread\include\rtthread.h
+.\build\stdlib.o: rt-thread\components\finsh\finsh.h
+.\build\stdlib.o: rt-thread\include\rtdbg.h
+.\build\stdlib.o: rt-thread\components\utilities\ulog\ulog.h
+.\build\stdlib.o: rt-thread\components\utilities\ulog\ulog_def.h

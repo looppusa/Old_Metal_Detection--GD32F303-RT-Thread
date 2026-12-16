@@ -1,0 +1,13 @@
+.\build\console_be.o: rt-thread\components\utilities\ulog\backend\console_be.c
+.\build\console_be.o: rt-thread\include\rthw.h
+.\build\console_be.o: rt-thread\include\rtthread.h
+.\build\console_be.o: .\rtconfig.h
+.\build\console_be.o: rt-thread\include\rtdebug.h
+.\build\console_be.o: rt-thread\include\rtdef.h
+.\build\console_be.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\console_be.o: rt-thread\include\rtservice.h
+.\build\console_be.o: rt-thread\include\rtm.h
+.\build\console_be.o: rt-thread\include\rtthread.h
+.\build\console_be.o: rt-thread\components\finsh\finsh.h
+.\build\console_be.o: rt-thread\components\utilities\ulog\ulog.h
+.\build\console_be.o: rt-thread\components\utilities\ulog\ulog_def.h

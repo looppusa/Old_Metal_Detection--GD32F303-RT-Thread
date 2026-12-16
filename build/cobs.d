@@ -1,0 +1,11 @@
+.\build\cobs.o: packages\cobs\cobs.c
+.\build\cobs.o: packages\cobs\cobs.h
+.\build\cobs.o: rt-thread\include\rtthread.h
+.\build\cobs.o: .\rtconfig.h
+.\build\cobs.o: rt-thread\include\rtdebug.h
+.\build\cobs.o: rt-thread\include\rtdef.h
+.\build\cobs.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\cobs.o: rt-thread\include\rtservice.h
+.\build\cobs.o: rt-thread\include\rtm.h
+.\build\cobs.o: rt-thread\include\rtthread.h
+.\build\cobs.o: rt-thread\components\finsh\finsh.h

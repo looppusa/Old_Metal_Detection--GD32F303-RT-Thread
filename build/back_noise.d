@@ -1,0 +1,13 @@
+.\build\back_noise.o: packages\dataprocess\back_noise.c
+.\build\back_noise.o: packages\dataprocess\back_noise.h
+.\build\back_noise.o: packages\dataprocess\math_lib.h
+.\build\back_noise.o: .\packages\dataprocess\Include\arm_math.h
+.\build\back_noise.o: .\packages\dataprocess\Include\core_cm4.h
+.\build\back_noise.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\build\back_noise.o: .\packages\dataprocess\Include\core_cmInstr.h
+.\build\back_noise.o: .\packages\dataprocess\Include\cmsis_armcc.h
+.\build\back_noise.o: .\packages\dataprocess\Include\core_cmFunc.h
+.\build\back_noise.o: .\packages\dataprocess\Include\core_cmSimd.h
+.\build\back_noise.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\build\back_noise.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\build\back_noise.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h

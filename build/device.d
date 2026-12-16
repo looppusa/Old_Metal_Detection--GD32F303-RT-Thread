@@ -1,0 +1,10 @@
+.\build\device.o: rt-thread\src\device.c
+.\build\device.o: rt-thread\include\rtthread.h
+.\build\device.o: .\rtconfig.h
+.\build\device.o: rt-thread\include\rtdebug.h
+.\build\device.o: rt-thread\include\rtdef.h
+.\build\device.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\device.o: rt-thread\include\rtservice.h
+.\build\device.o: rt-thread\include\rtm.h
+.\build\device.o: rt-thread\include\rtthread.h
+.\build\device.o: rt-thread\components\finsh\finsh.h

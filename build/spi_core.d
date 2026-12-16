@@ -1,0 +1,12 @@
+.\build\spi_core.o: rt-thread\components\drivers\spi\spi_core.c
+.\build\spi_core.o: rt-thread\components\drivers\include\drivers/spi.h
+.\build\spi_core.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdlib.h
+.\build\spi_core.o: rt-thread\include\rtthread.h
+.\build\spi_core.o: .\rtconfig.h
+.\build\spi_core.o: rt-thread\include\rtdebug.h
+.\build\spi_core.o: rt-thread\include\rtdef.h
+.\build\spi_core.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\spi_core.o: rt-thread\include\rtservice.h
+.\build\spi_core.o: rt-thread\include\rtm.h
+.\build\spi_core.o: rt-thread\include\rtthread.h
+.\build\spi_core.o: rt-thread\components\finsh\finsh.h

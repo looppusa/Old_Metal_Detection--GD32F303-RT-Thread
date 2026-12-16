@@ -1,0 +1,12 @@
+.\build\cmd.o: rt-thread\components\finsh\cmd.c
+.\build\cmd.o: rt-thread\include\rthw.h
+.\build\cmd.o: rt-thread\include\rtthread.h
+.\build\cmd.o: .\rtconfig.h
+.\build\cmd.o: rt-thread\include\rtdebug.h
+.\build\cmd.o: rt-thread\include\rtdef.h
+.\build\cmd.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\cmd.o: rt-thread\include\rtservice.h
+.\build\cmd.o: rt-thread\include\rtm.h
+.\build\cmd.o: rt-thread\include\rtthread.h
+.\build\cmd.o: rt-thread\components\finsh\finsh.h
+.\build\cmd.o: F:\KEIL\KEIL\ARM\ARMCC\Bin\..\include\string.h
